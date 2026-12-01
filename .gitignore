@@ -1,0 +1,6 @@
+rack_oo_java/*.class
+rack_oo_java/saida_java/
+rack_oo_java/entrada.wav
+.idea/
+*.iml
+out/
