@@ -62,3 +62,6 @@ Salvo em: audio_processado.wav
 | **Delay** | Feedback / Mix | `0.35` / `0.35` |
 | **Fade-in** | Duração | `1,0 s` (curva linear) |
 | **Fade-out** | Duração | `1,5 s` (curva linear) |
+
+# declaração do uso de IA
+  * esse código possui  trechos realizados  com o auxílio  de IA gemine revisados e testados por jean withor*
