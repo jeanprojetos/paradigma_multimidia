@@ -26,4 +26,8 @@ Este projeto realiza o processamento programático de áudio em Python utilizand
    python ganhofade.py
    ```
 4. **Resultado:**
-   * Ao finalizar, o terminal exibirá a mensagem de confirmação e o arquivo processado estará disponível na pasta do projeto como `audio_ganhofade.wav`.
+   * Ao finalizar, o terminal exibirá a mensagem de confirmação e o arquivo processado estará disponível na pasta do projeto como `audio_ganhofade.wav`. *
+  
+     
+     # declaração do uso de IA
+  * esse código possui  trechos realizados  com o auxílio  de IA gemine revisados e testados por jean withor*
