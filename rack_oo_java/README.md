@@ -83,7 +83,7 @@ rack           18.360       saida_java/java_rack.wav
 rack_completo  24.937       saida_java/java_rack_completo.wav
 ```
 
-Os tempos são a média de 10 execuções, depois de 20 execuções de aquecimento (a JVM otimiza o código no início). Variam conforme a máquina: [informar o processador usado].
+Os tempos são a média de 10 execuções, depois de 20 execuções de aquecimento (a JVM otimiza o código no início). Variam conforme a máquina.
 
 ## Declaração de uso de IA
 

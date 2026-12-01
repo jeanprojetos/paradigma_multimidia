@@ -77,7 +77,7 @@ Como ler:
 
 - Um loop de 2 s ou 4 s cabe (1 ou 2 compassos); um de 3 s não, porque equivale a 1,5 compasso.
 - Os arredondamentos em amostras vêm de `round(segundos * 44100)`: 0,375 s dá 16537,5, que vira 16538, e 0,125 s dá 5512,5, que vira 5513.
-- O tempo de execução varia conforme a máquina: [informar o processador usado]. Como o Prolog só calcula parâmetros e não processa amostras, esse tempo não é comparável ao dos efeitos de áudio nos outros paradigmas.
+- O tempo de execução varia conforme a máquina. Como o Prolog só calcula parâmetros e não processa amostras, esse tempo não é comparável ao dos efeitos de áudio nos outros paradigmas.
 
 ## Declaração de uso de IA
 
